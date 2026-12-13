@@ -1,8 +1,4 @@
-<div><img src="/gif2.gif" alt="прикольный" width="30"> | че че че че</div>
-</br>
-<img src="/gif3.gif" alt="иван буренин" width="100%">
-приплыли
-https://www.youtube.com/watch?v=b7pIMeDG4rc
+<img src="/cb50a0a74f1035a65785cca44b6fc953.jpg" alt="" width="100%">
 
 
 
