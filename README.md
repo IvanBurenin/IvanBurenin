@@ -1,4 +1,4 @@
-<img src="/gif1.gif" alt="" width="">
+<img src="/gif1.gif" alt="" width="30%">
 
 
 
