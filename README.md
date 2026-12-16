@@ -1,4 +1,4 @@
-<img src="/a5790e980a5a3d985ffbb5ae7b9dcd82.jpg" alt="" width="30%">
+<img src="/8469a94e-b326-4f0f-b3a1-5b7b70ed46ef.png" alt="" width="30%">
 
 
 
